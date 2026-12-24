@@ -2,9 +2,11 @@
 
 End-to-end analytics project: raw open data → **SQL Server star schema** → **Power BI dashboard** answering *when, where and why* Toronto subway delays happen.
 
-<!-- Add real dashboard screenshots to images/ (01_overview.png ... 04_stations_lines.png) and uncomment:
 ![Dashboard overview](images/01_overview.png)
--->
+
+| Delay Causes | Day & Hour | Stations & Lines |
+|---|---|---|
+| ![](images/02_delay_causes.png) | ![](images/03_day_hour.png) | ![](images/04_stations_lines.png) |
 
 ![Hour of day](docs/figures/hour_share.png)
 
